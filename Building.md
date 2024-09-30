@@ -14,7 +14,7 @@
   * `tar -xJf dbus-1.14.10.tar.xz`
   * `cd dbus-1.14.10/`
   * `CFLAGS=-mno-outline-atomics ./configure --host=aarch64-linux-musl --prefix=/usr/aarch64-linux-musl`
-  * `CFLAGS=-mno-outline-atomics make`
+  * `make`
   * `make install`
 * `apk add git curl`
 * `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs/ | sh`
